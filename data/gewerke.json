@@ -1,0 +1,40 @@
+[
+  {"id": 1, "name": "Maurer und Betonbauer", "taetigkeiten": [
+    {"id": 1, "name": "Mauerwerk erstellen", "einheit": "m²", "zeit_pro_einheit": 0.8, "material": [{"name": "Ziegel", "menge_pro_einheit": 50, "preis": 0.45}, {"name": "Mörtel", "menge_pro_einheit": 0.03, "preis": 12}]},
+    {"id": 2, "name": "Beton gießen", "einheit": "m³", "zeit_pro_einheit": 1.5, "material": [{"name": "Beton", "menge_pro_einheit": 1, "preis": 95}]},
+    {"id": 3, "name": "Schalung aufbauen", "einheit": "m²", "zeit_pro_einheit": 0.6, "material": [{"name": "Schalungsplatten", "menge_pro_einheit": 1.1, "preis": 8}]}
+  ]},
+  {"id": 2, "name": "Fliesenleger", "taetigkeiten": [
+    {"id": 1, "name": "Boden fliesen", "einheit": "m²", "zeit_pro_einheit": 1.2, "material": [{"name": "Fliesen", "menge_pro_einheit": 1.05, "preis": 25}, {"name": "Kleber", "menge_pro_einheit": 4, "preis": 1.2}]},
+    {"id": 2, "name": "Wand fliesen", "einheit": "m²", "zeit_pro_einheit": 1.5, "material": [{"name": "Fliesen", "menge_pro_einheit": 1.05, "preis": 28}, {"name": "Kleber", "menge_pro_einheit": 5, "preis": 1.2}]}
+  ]},
+  {"id": 3, "name": "Elektriker", "taetigkeiten": [
+    {"id": 1, "name": "Steckdosen installieren", "einheit": "Stück", "zeit_pro_einheit": 0.4, "material": [{"name": "Steckdose", "menge_pro_einheit": 1, "preis": 8}, {"name": "Kabel", "menge_pro_einheit": 5, "preis": 1.5}]},
+    {"id": 2, "name": "Verkabelung", "einheit": "m", "zeit_pro_einheit": 0.15, "material": [{"name": "NYM-Kabel", "menge_pro_einheit": 1, "preis": 1.8}]}
+  ]},
+  {"id": 4, "name": "Installateur", "taetigkeiten": [
+    {"id": 1, "name": "Wasserleitungen verlegen", "einheit": "m", "zeit_pro_einheit": 0.3, "material": [{"name": "Kupferrohr", "menge_pro_einheit": 1, "preis": 6.5}]},
+    {"id": 2, "name": "Heizkörper montieren", "einheit": "Stück", "zeit_pro_einheit": 1.0, "material": [{"name": "Heizkörper", "menge_pro_einheit": 1, "preis": 180}]}
+  ]},
+  {"id": 5, "name": "Maler und Lackierer", "taetigkeiten": [
+    {"id": 1, "name": "Wände streichen", "einheit": "m²", "zeit_pro_einheit": 0.3, "material": [{"name": "Farbe", "menge_pro_einheit": 0.15, "preis": 8}]},
+    {"id": 2, "name": "Tapezieren", "einheit": "m²", "zeit_pro_einheit": 0.5, "material": [{"name": "Tapete", "menge_pro_einheit": 1.1, "preis": 12}]}
+  ]},
+  {"id": 6, "name": "Dachdecker", "taetigkeiten": [
+    {"id": 1, "name": "Dachziegel verlegen", "einheit": "m²", "zeit_pro_einheit": 0.7, "material": [{"name": "Dachziegel", "menge_pro_einheit": 15, "preis": 1.2}]},
+    {"id": 2, "name": "Unterspannbahn", "einheit": "m²", "zeit_pro_einheit": 0.2, "material": [{"name": "Unterspannbahn", "menge_pro_einheit": 1.1, "preis": 3.5}]}
+  ]},
+  {"id": 7, "name": "Zimmerer", "taetigkeiten": [
+    {"id": 1, "name": "Dachstuhl errichten", "einheit": "m²", "zeit_pro_einheit": 1.8, "material": [{"name": "Holz", "menge_pro_einheit": 0.05, "preis": 450}]},
+    {"id": 2, "name": "Holzbalken einbauen", "einheit": "m", "zeit_pro_einheit": 0.5, "material": [{"name": "Balken", "menge_pro_einheit": 1, "preis": 35}]}
+  ]},
+  {"id": 8, "name": "Estrichleger", "taetigkeiten": [
+    {"id": 1, "name": "Estrich einbringen", "einheit": "m²", "zeit_pro_einheit": 0.4, "material": [{"name": "Estrich", "menge_pro_einheit": 0.06, "preis": 180}]}
+  ]},
+  {"id": 9, "name": "Trockenbau", "taetigkeiten": [
+    {"id": 1, "name": "Rigipsplatten montieren", "einheit": "m²", "zeit_pro_einheit": 0.5, "material": [{"name": "Rigips", "menge_pro_einheit": 1.1, "preis": 6}, {"name": "Profile", "menge_pro_einheit": 2, "preis": 2.5}]}
+  ]},
+  {"id": 10, "name": "Bodenleger", "taetigkeiten": [
+    {"id": 1, "name": "Laminat verlegen", "einheit": "m²", "zeit_pro_einheit": 0.6, "material": [{"name": "Laminat", "menge_pro_einheit": 1.05, "preis": 18}]}
+  ]}
+]
